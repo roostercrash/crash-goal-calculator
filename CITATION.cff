@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this calculator or its table, please cite it as below."
+type: software
+title: "Crash goal calculator: exact chance to reach a balance goal in crash games"
+authors:
+  - name: "RoosterCrash"
+    website: "https://roostercrash.com/"
+version: "1.0.0"
+date-released: "2026-12-23"
+url: "https://roostercrash.com/en/crash-simulator/"
+abstract: "Python calculator and table of 380 plans with the exact chance to grow a balance to a goal in a crash game with 97% RTP, betting the same amount at a fixed cash-out multiplier."
+keywords:
+  - probability
+  - crash games
+  - expected value
+  - gambler's ruin
